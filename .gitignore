@@ -1,0 +1,7 @@
+/vendor/
+/writable/
+.env
+.env.production
+.idea/
+.vscode/
+node_modules/
